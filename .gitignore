@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+
+# Local datasets and generated outputs
+data/
+outputs/*.pt
+outputs/*.pth
+outputs/*.csv
+
+# Local environment folders
+.venv/
+venv/
+env/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
